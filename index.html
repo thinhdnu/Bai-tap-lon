@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DThinh Spa & Wellness - Thư Giãn & Chăm Sóc Toàn Diện</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-spa"></i>
+                    <span>DThinh Spa</span>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="active">Trang Chủ</a></li>
+                        <li><a href="services.html">Dịch Vụ</a></li>
+                        <li><a href="reviews.html">Đánh Giá</a></li>
+                        <li><a href="#contact">Liên Hệ</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <button class="btn btn-login">Đăng Nhập</button>              
+                    <button class="btn btn-signup">Đăng Ký</button>                    
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Tìm Lại Cân Bằng Cuộc Sống</h1>
+            <p class="hero-subtitle">Trải nghiệm dịch vụ massage và spa cao cấp, chuyên nghiệp</p>
+            <a href="#booking" class="btn btn-primary">Đặt Lịch Ngay</a>
+        </div>
+    </section>
+
+    <!-- FEATURED SERVICES -->
+    <section class="featured-services">
+        <div class="container">
+            <h2 class="section-title">Dịch Vụ Phổ Biến</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-massage"></i>
+                    </div>
+                    <h3>Massage Thư Giãn</h3>
+                    <p>Massage toàn thân giúp thư giãn cơ bắp, giảm stress</p>
+                    <span class="price">200,000đ</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Chăm Sóc Da Mặt</h3>
+                    <p>Liệu pháp dưỡng da mặt tự nhiên, an toàn và hiệu quả</p>
+                    <span class="price">250,000đ</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hot-tub"></i>
+                    </div>
+                    <h3>Ngâm Nước Nóng</h3>
+                    <p>Liệu pháp ngâm nước nóng với tinh dầu thảo dược</p>
+                    <span class="price">180,000đ</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Trị Liệu Phục Hồi</h3>
+                    <p>Trị liệu đặc biệt cho các vấn đề cơ xương khớp</p>
+                    <span class="price">300,000đ</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-flower"></i>
+                    </div>
+                    <h3>Gội Đầu Dưỡng</h3>
+                    <p>Gội đầu chuyên sâu kết hợp massage đầu và cổ</p>
+                    <span class="price">150,000đ</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Gói VIP Luxury</h3>
+                    <p>Gói trị liệu toàn diện kết hợp multiple services</p>
+                    <span class="price">800,000đ</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="services.html" class="btn btn-secondary">Xem Tất Cả Dịch Vụ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <h2 class="section-title">Đặt Lịch Hẹn</h2>
+            <form class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Họ Tên</label>
+                        <input type="text" id="name" name="name" placeholder="Nhập tên của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Số Điện Thoại</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0xxx xxx xxx" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Ngày Hẹn</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="time">Thời Gian</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Chọn Dịch Vụ</label>
+                        <select id="service" name="service" required>
+                            <option value="">-- Chọn dịch vụ --</option>
+                            <option value="massage">Massage Thư Giãn</option>
+                            <option value="facials">Chăm Sóc Da Mặt</option>
+                            <option value="bath">Ngâm Nước Nóng</option>
+                            <option value="therapy">Trị Liệu Phục Hồi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Ghi Chú Thêm (Tùy Chọn)</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="Ghi chú thêm nếu có..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Xác Nhận Đặt Lịch</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CONTACT & INFO SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Giờ Mở Cửa</h3>
+                    <p>Thứ 2 - Thứ 6: 09:00 - 20:00</p>
+                    <p>Thứ 7 - Chủ Nhật: 10:00 - 21:00</p>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Địa Chỉ</h3>
+                    <p>123 Đường Thư Giãn</p>
+                    <p>Quận 1, TP. Hồ Chí Minh</p>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Liên Hệ</h3>
+                    <p>Hotline: 0901 234 567</p>
+                    <p>Email: info@dthinhspa.com</p>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Đánh Giá</h3>
+                    <p>★★★★★ (4.8/5)</p>
+                    <p>Từ 1,250+ khách hàng</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Về Chúng Tôi</h4>
+                    <p>DThinh Spa là một trong những spa hàng đầu, cam kết mang đến trải nghiệm thư giãn tuyệt vời.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên Kết Nhanh</h4>
+                    <ul>
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li><a href="services.html">Dịch Vụ</a></li>
+                        <li><a href="reviews.html">Đánh Giá</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Mạng Xã Hội</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DThinh Spa & Wellness. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

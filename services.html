@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch Vụ - DThinh Spa & Wellness</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-spa"></i>
+                    <span>DThinh Spa</span>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li><a href="services.html" class="active">Dịch Vụ</a></li>
+                        <li><a href="reviews.html">Đánh Giá</a></li>
+                        <li><a href="index.html#contact">Liên Hệ</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <button class="btn btn-login">Đăng Nhập</button>
+                    <button class="btn btn-signup">Đăng Ký</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SERVICES PAGE HERO -->
+    <section class="page-hero">
+        <h1>Danh Sách Dịch Vụ</h1>
+        <p>Chọn dịch vụ phù hợp với nhu cầu của bạn</p>
+    </section>
+
+    <!-- SERVICES GRID -->
+    <section class="services-page">
+        <div class="container">
+            <div class="services-full-grid">
+                <!-- Service 1 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="service-details">
+                        <h3>Massage Thư Giãn</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 60 phút</p>
+                        <p class="description">Massage toàn thân giúp giảm stress, thư giãn cơ bắp và tái tạo năng lượng. Sử dụng dầu thảo dược cao cấp.</p>
+                        <div class="service-footer">
+                            <span class="price">200,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Massage Thư Giãn', '200,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="service-details">
+                        <h3>Chăm Sóc Da Mặt Cơ Bản</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 45 phút</p>
+                        <p class="description">Làm sạch, tẩy tế bào chết, cấp nước và dưỡng da với các sản phẩm thiên nhiên cao cấp.</p>
+                        <div class="service-footer">
+                            <span class="price">250,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Chăm Sóc Da Mặt Cơ Bản', '250,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="service-details">
+                        <h3>Ngâm Nước Nóng Thảo Dược</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 30 phút</p>
+                        <p class="description">Ngâm nước nóng kết hợp tinh dầu thảo dược, giúp lưu thông máu và phục hồi cơ thể.</p>
+                        <div class="service-footer">
+                            <span class="price">180,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Ngâm Nước Nóng Thảo Dược', '180,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <div class="service-details">
+                        <h3>Trị Liệu Phục Hồi Cơ Xương Khớp</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 90 phút</p>
+                        <p class="description">Chuyên trị các vấn đề về cơ xương khớp, giảm đau lưng, đau vai gáy, tổn thương do lao động.</p>
+                        <div class="service-footer">
+                            <span class="price">300,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Trị Liệu Phục Hồi', '300,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    <div class="service-details">
+                        <h3>Gội Đầu Dưỡng Chuyên Sâu</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 45 phút</p>
+                        <p class="description">Gội đầu kết hợp massage đầu, cổ, vai; giúp thư giãn và cải thiện lưu thông máu não.</p>
+                        <div class="service-footer">
+                            <span class="price">150,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Gội Đầu Dưỡng', '150,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                    <div class="service-details">
+                        <h3>Trị Liệu Da Chuyên Sâu</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 60 phút</p>
+                        <p class="description">Trị liệu chuyên sâu cho da mụn, da nhạy cảm, da lão hóa sử dụng công nghệ hiện đại.</p>
+                        <div class="service-footer">
+                            <span class="price">350,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Trị Liệu Da Chuyên Sâu', '350,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);"></div>
+                    <div class="service-details">
+                        <h3>Massage Đá Nóng</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 75 phút</p>
+                        <p class="description">Massage toàn thân bằng đá nóng tự nhiên, kích thích tuần hoàn máu và giảm căng cơ.</p>
+                        <div class="service-footer">
+                            <span class="price">280,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Massage Đá Nóng', '280,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);"></div>
+                    <div class="service-details">
+                        <h3>Massage Thái Cổ Truyền</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 90 phút</p>
+                        <p class="description">Massage Thái truyền thống, kích thích huyệt đạo, cân bằng năng lượng cơ thể.</p>
+                        <div class="service-footer">
+                            <span class="price">320,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Massage Thái Cổ Truyền', '320,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 9 -->
+                <div class="service-item">
+                    <div class="service-image" style="background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);"></div>
+                    <div class="service-details">
+                        <h3>Gói VIP Luxury - Trị Liệu Toàn Diện</h3>
+                        <p class="duration"><i class="fas fa-clock"></i> 180 phút</p>
+                        <p class="description">Gói trị liệu toàn diện kết hợp massage, chăm sóc da, ngâm nước, mặt nạ cao cấp.</p>
+                        <div class="service-footer">
+                            <span class="price">800,000đ</span>
+                            <button class="btn btn-primary btn-small" onclick="bookService('Gói VIP Luxury', '800,000đ')">Đặt Lịch</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STAFF SECTION -->
+    <section class="staff-section">
+        <div class="container">
+            <h2 class="section-title">Đội Ngũ Nhân Viên Chuyên Nghiệp</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <h3>Linh</h3>
+                    <p class="staff-role">Chuyên Viên Massage</p>
+                    <p class="staff-exp">8 năm kinh nghiệm</p>
+                    <div class="staff-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>(4.9/5)</span>
+                    </div>
+                </div>
+
+                <div class="staff-card">
+                    <div class="staff-avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <h3>Hà</h3>
+                    <p class="staff-role">Chuyên Viên Chăm Sóc Da</p>
+                    <p class="staff-exp">6 năm kinh nghiệm</p>
+                    <div class="staff-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>(4.8/5)</span>
+                    </div>
+                </div>
+
+                <div class="staff-card">
+                    <div class="staff-avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <h3>Minh</h3>
+                    <p class="staff-role">Chuyên Viên Trị Liệu</p>
+                    <p class="staff-exp">10 năm kinh nghiệm</p>
+                    <div class="staff-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>(5.0/5)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Về Chúng Tôi</h4>
+                    <p>DThinh Spa là một trong những spa hàng đầu, cam kết mang đến trải nghiệm thư giãn tuyệt vời.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên Kết Nhanh</h4>
+                    <ul>
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li><a href="services.html">Dịch Vụ</a></li>
+                        <li><a href="reviews.html">Đánh Giá</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Mạng Xã Hội</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DThinh Spa & Wellness. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function bookService(serviceName, price) {
+            alert(`Bạn chọn: ${serviceName} - ${price}`);
+            // Chuyển hướng sang trang đặt lịch
+            window.location.href = 'index.html#booking';
+        }
+    </script>
+</body>
+</html>
